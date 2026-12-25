@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-, "app/Login/page.jsx", "app/utils/libra/client.jsx"  ],
+, "app/Login/page.jsx", "app/utils/libra/client.jsx", "app/Function/page.jsx", "app/api/user/route.js"  ],
   "exclude": ["node_modules"]
 }
